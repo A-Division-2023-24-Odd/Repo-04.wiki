@@ -1,4 +1,4 @@
-# Identifying Clint`s Objective
+# Identifying Client`s Objective
 
 | Sl.no |   Functions from User perspective   |    Functions from designer perspective  |
 |-----------|----------------------------------------|-------------------------------------------|
