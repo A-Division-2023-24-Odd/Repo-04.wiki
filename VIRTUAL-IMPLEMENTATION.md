@@ -74,8 +74,7 @@
 
 ## Actuator
 
-![12](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/30d1da90-efab-4fb3-af4a-ea469beac71c)
-
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/42da302a-a43d-49fd-98bb-8b259e82c368)
 
 
 
