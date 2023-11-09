@@ -22,3 +22,9 @@
 
 |  OBJECTIVE |  CONSTRAINTS |  FUNCTION |
 |------------|------|-----| 
+|automatic| aluminium tin cans| sensing of can|
+|equipped with safety features| only 1 can can be crushed at once |has a storage|
+|portability| blue colour for the machine| storage for crushed cans|
+| use of standard parts| 10 cans can be crushed under a minute| indication|
+| reliablity| cost < 5000| move crushed cans to disposal unit|
+|----------|---------| weigh the crushed cans|
