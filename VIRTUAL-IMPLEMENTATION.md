@@ -74,7 +74,8 @@
 
 ## Actuator
 
-![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/42da302a-a43d-49fd-98bb-8b259e82c368)
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/7396e5b6-241c-4f81-8641-336ede375072)
+
 
 ## Complete cicuit 
 
