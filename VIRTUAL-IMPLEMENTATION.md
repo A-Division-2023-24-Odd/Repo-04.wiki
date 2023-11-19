@@ -62,11 +62,6 @@
    5. Bolt
   
 
-![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/a2fcc05d-3130-40a8-9a26-620ddf682216)
-    
-
-  6. Nut
-
 
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/4729d478-8de2-4e95-ba0e-4e5b85fba447)
 
