@@ -114,18 +114,21 @@
 
 ## Flow chart of handling unit
 
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/145149905/ef0ec0da-6c65-4223-b32c-5363cefc8231)
 
-![HANDLING UNIT](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/b195bc52-c933-4980-b222-748b935879b8)
+
 
 
 ## Flow chart of storage unit
 
-![STORAGE UNIT](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/b83a6d5c-e9cc-46b0-b9ea-3b6deb686692)
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/145149905/1a267ed7-f71f-4945-8988-2b77f55215fa)
+
 
 
 ## Flow chart of indication unit
   
-![INDICATION UNIT](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/638f36d3-4bf0-4fb1-bf31-207b2aa15d79)
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/145149905/51520970-d459-4e6f-a1d3-51faad49afa8)
+
 
 
 
