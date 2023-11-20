@@ -131,8 +131,8 @@
 
 ##  Flow chart of disposal unit
   
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/145149905/2897d858-a8b4-4ac0-9f4a-45b8658bf605)
 
-![DISPOSAL UNIT](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/3707501d-b027-4810-a13d-39e1101a94c3)
 
 
 
