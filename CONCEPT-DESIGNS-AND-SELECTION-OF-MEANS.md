@@ -1,20 +1,5 @@
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 SELECTION OF MEANS
 <html>
 <body>
@@ -46,6 +31,8 @@ Square box | rectangular storage | square box | bin | bin
 
  # CONCEPT 1
 
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/6c4934a2-8e5b-4285-aa96-ffcb538a038f)
+
 
    
  # CONCEPT 2 
@@ -69,6 +56,8 @@ Square box | rectangular storage | square box | bin | bin
    
 # SELECTED CONCEPT 
   
+![image](https://github.com/A-Division-2023-24-Odd/Repo-04/assets/147051477/1806db2d-5c54-4de0-b639-4ddeb621831a)
+
    
    
   
