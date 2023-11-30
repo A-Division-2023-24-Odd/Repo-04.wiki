@@ -3,7 +3,7 @@
 ||SUBSYTEM 1 (Handling System )|
 |1|OPERATOR|APRAMEY D|ARDIUNO|MEGA 2560|1|
 |2|CABLE|APRAMEY D|CABLE|1.5m|1|
-|3|CONNECTIONS|MAITRI|JUMPER WIRES(male to male)|15cm|20|
+|3|CONNECTIONS|MAITRI|Single strand wire|1m (black,green)|each 1|
 |4|CONNECTIONS|MAITRI|JUMPER WIRES(male to female)|15cm|20|
 |5|POWER JACK|PRATIKSHA|DC power jack female adapter con|
 ||SUBSYTEM 2 (Indication System)|
