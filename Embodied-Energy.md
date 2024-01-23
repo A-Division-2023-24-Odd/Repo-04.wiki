@@ -1,3 +1,31 @@
+## Embodied energy
+
+Embodied energy: Sum of all energies required to produce goods or services. The concept is usually helpful in determining the efficiency of energy producing or energy saving devices. It also helps us to map the greenhouse emissions and check whether a product is contributing to global warming or not.
+
+## FORMULAE USED
+
+1. Volume of cylinder = pi x r^2 x h.
+2. Total volume = Volume of individual x Quantity
+3. Density = mass/volume
+4. mass = density x volume
+5. .Total mass = mass of individual item x quantity
+6. .Net embodied energy = unit embodied energy x total mass
+
+## NOTE
+
+ Height , depth and thickness are used synonymously
+Width and breadth are the same terms
+Calculations are done in SI units only.
+* SI unit for length, width, thickness and radius is meters.
+* SI unit for density is kg/m^3
+* SI unit for mass is kg
+* SI unit for unit embodied and total embodied energy is MJ/kg usually
+Densities in kg/m^3
+Foam board = 62
+Acrylic sheet =1200
+Steel = 7750(for nuts and bolts)
+
+
 |sl.no|consumables|L(m)|W(m)|T(m)|V(m)
 |-----|-----|-----|-----|-----|-----|
 |01|Foam|
