@@ -54,5 +54,5 @@ SL.NO | Constituents | Length (in m) | Width (in m) | Thickness (in m) | Radius 
 | ||||||
 |||||||||||||total=8.76|
 
- ## total = 89.883378 
+ ## total =1089.883378  MJ/kg.
 
