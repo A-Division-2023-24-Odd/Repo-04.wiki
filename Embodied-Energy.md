@@ -26,8 +26,8 @@ Acrylic sheet =1200
 Steel = 7750(for nuts and bolts)
 
 
-|sl.no|consumables|L(m)|W(m)|T(m)|V(m)
-|-----|-----|-----|-----|-----|-----|
+SL.NO | Constituents | Length (in m) | Width (in m) | Thickness (in m) | Radius (in m) | Volume (cubic meters) | Weight (in kg) | Quantity | Total volume (cubic metres) | Total Weight (in Kg) | Unit of Embodied energy | Total Embodied Energy (MJ/Kg)|
+|-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --| 
 |01|Foam|
 |I|Base|0.3|0.42|0.012|0.0015|
 |II|Wall 1|0.31|0.21|0.01|0.00034|
