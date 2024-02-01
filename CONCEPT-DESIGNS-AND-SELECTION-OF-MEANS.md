@@ -1,9 +1,6 @@
 
 
 SELECTION OF MEANS
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Activity 4 - Selection of means for each concepts |  
 
