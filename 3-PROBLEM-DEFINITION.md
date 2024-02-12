@@ -119,7 +119,12 @@ Material | no | yes | yes | yes
 16 | should it move the crushed cans to dispense | yes |   | ✔ |  
 17 | should it weigh the crushed cans? | yes |   | ✔ |  
 # 3.4 clent`s constraints 
-
+|sl.no | constraint |
+|--|--|
+|1| atleast 2 can per  minute |
+|2|  budget should be below 5000|
+|3|  portable|
+|4| less than 4kg|
 
 
 
