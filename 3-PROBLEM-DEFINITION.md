@@ -97,4 +97,41 @@ Material | no | yes | yes | yes
 | reliablity| cost < 5000| move crushed cans to disposal unit|
 |----------|---------| weigh the crushed cans|
 
+# 3.3 QUESTION AND ANSWER 
+
+  | Questions | Answers | Objective | Function | Constraint
+-- | -- | -- | -- | -- | --
+1 | Matetrial of can that can be crushed | aluminium,tin |   |   | ✔
+2 | Should it sense the presence of can? | Yes |   | ✔ |  
+3 | should it be manual or automated | Automated | ✔ |   |  
+4 | Does it require storage / cartridge ? | Yes |   | ✔ |  
+5 | Number of cans to crushed at once? | 1 |   |   | ✔
+6 | Equipped with safety features | Yes | ✔ |   |  
+7 | Storage for crushed can | Yes |   | ✔ |  
+8 | Colour of the machine | Blue |   |   | ✔
+9 | Cans crushed in 1 minute | 10 |   |   | ✔
+10 | Should it be portable | Yes | ✔ |   |  
+11 | Maximum Budget | <5000 |   |   | ✔
+12 | Indicators to determine weather the machine is on / off | Yes |   | ✔ |  
+13 | Use of stadndard parts | Yes | ✔ |   |  
+14 | should it have a storage bin | YES |   | ✔ |  
+15 | Reliable | Yes | ✔ |   |  
+16 | should it move the crushed cans to dispense | yes |   | ✔ |  
+17 | should it weigh the crushed cans? | yes |   | ✔ |  
+# 3.4 clent`s constraints 
+
+
+
+
+
+
+
+# 3.5 ESTABLISH FUNCTION
+SL.NO | Functions|
+-- | --|
+01 | Indication after completion|
+02| Machine on/off indication|
+03| give a indication after filling dustbin|
+04| crush effectively|
+05| Can Sensing and indication for it|
 
