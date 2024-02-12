@@ -64,7 +64,7 @@ Data | no | no | no | no
 Material | no | yes | yes | yes
 
 
-# IDENTIFYING CLIENT`S OBJECTIVE 
+# 3.2 IDENTIFYING CLIENT`S OBJECTIVE 
 
 ## Identifying Client`s Objective
 
